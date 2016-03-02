@@ -1,5 +1,5 @@
 ## Storage
-ActiveMQ消息可以持久化, 也可以非持久化. broker标签的`persistent`属性设置为true, 且使用`persistenceAdapter`标签来进行具体的存储机制设置. 另外, 针对queue和topic方式消息存储也不一样: queue方式下消息按照FIFO的方式存储; topic方式下由于一个消息被多个consumer消费, 因此不能一个消费者消费后就删除
+ActiveMQ消息可以持久化, 也可以非持久化. &lt;broker&gt;标签的`persistent`属性设置为true, 且使用`persistenceAdapter`标签来进行具体的存储机制设置. 另外, 针对queue和topic方式消息存储也不一样: queue方式下消息按照FIFO的方式存储; topic方式下由于一个消息被多个consumer消费, 因此不能一个消费者消费后就删除
 
 ### KahaDB
 KahaDB是5.3版本后默认的存储方式. 组成包括:
@@ -34,11 +34,11 @@ AMQ的属性配置:
 - ACTIVEMQ_LOCK: 锁表. 只运行一个broker使用
 
 ### Memory
-当设置broker标签的persistent为false时(此属性默认为true),表示使用memory
+当设置&lt;broker&gt;标签的persistent为false时(此属性默认为true),表示使用memory
 
 ## subscription recovery policy
 适用于nondurable topic consumers.使用PERSISTENT方式来保存消息有时候会比较慢.同时, 有些情况下, client只会短暂的不可用. 这时就可以不用持久化消息,而使用subscription recovery policy.
-subscription recovery policy使用标签subscriptionRecoveryPolicy来表示,可对topic destination进行配置. ActiveMQ中提供了如下的策略:
+subscription recovery policy使用标签&lt;subscriptionRecoveryPolicy&gt;来表示,可对topic destination进行配置. ActiveMQ中提供了如下的策略:
 - FixedSizedSubscriptionRecoveryPolicy
 ![FixedSizedSubscriptionRecoveryPolicy属性](attachment/img/3/fixedsizedsubscriptionrecoverypolicy-properties.png)
 - FixedCountSubscriptionRecoveryPolicy
