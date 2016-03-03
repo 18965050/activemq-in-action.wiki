@@ -2,6 +2,7 @@
 ActiveMQ支持主从(*master/slave*)方式的broker集群. 这又分为:
 - shared nothing: 每个broker都有自己的message storage
 ![shared nothing](attachment/img/6/master-slave-sharenothing.png)
+
   这种情况下, master从producer接收消息, 并传送给slave, 等待slave收到消息并处理过(比如持久化), 然后master再进行消息处理, 最后发送ack给producer
   这种方式存在如下缺点:
 	- slave连接到master之前的被处理过的消息不会再slave中复制, 除非master设置了waitForSlave属性(master会一直等待到slave连接到master之后,才会接受消息)
