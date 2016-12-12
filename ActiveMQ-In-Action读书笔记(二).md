@@ -20,6 +20,7 @@ connector使用uri(统一资源定位符)来表示. 在ActiveMQ中, uri既可以
 
 ### network connector
 network connector默认情况下是单向的, 即从一个broker发送消息给另一个broker, 这被称为forward bridge. 但有时候我们希望是双向的, 一个broker不仅向外发送消息, 也接收消息, 此称为duplex bridge.
+
 ![单向和双向的network connector](attachment/img/2/network-connector-forward-duplex.png)
 
 - static: `static:(uri1,uri2,uri3,...)?key=value`. 用于broker地址已知的情况下. 本地broker会连接到static中的每一个broker

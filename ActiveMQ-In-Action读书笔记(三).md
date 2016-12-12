@@ -3,7 +3,7 @@ ActiveMQ消息可以持久化, 也可以非持久化. &lt;broker&gt;标签的`pe
 
 ### KahaDB
 KahaDB是5.3版本后默认的存储方式. 组成包括:
-- data logs:多个数据数据日志, 数据被添加到文件末尾. 文件名格式为 db-<Number>.log. 当一个日志文件写满时, 会重新创建新的日志文件, 同时Number也会增大. 当消息没有被引用时, 就可以归档会删除
+- data logs:多个数据日志, 数据被添加到文件末尾. 文件名格式为 db-<Number>.log. 当一个日志文件写满时, 会重新创建新的日志文件, 同时Number也会增大. 当消息没有被引用时, 就可以归档会删除
 - cache: 存放被活跃consumer消费的消息数据
 - BTree indexes: 数据日志中消息的MessageID索引
 

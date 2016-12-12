@@ -7,7 +7,7 @@
 ```
 Session session = connection.createSession(false, Session.AUTO_ACKNOWLEDGE);
 ```
-  在这种情况下, producer每发送一条消息, 都需要等待broker给出ack. 我们可以使用事务批次(*transaction batch*)发送,这样producer在session.commit情况下才会真正将消息发送给broker.类似代码如下:
+  在这种情况下, producer每发送一条消息, 都不需要等待broker给出ack. 我们可以使用事务批次(*transaction batch*)发送,这样producer在session.commit情况下才会真正将消息发送给broker.类似代码如下:
 ```
 Session session = connection.createSession(true, Session.SESSION_TRANSACTED);
 Topic topic = session.createTopic("Test.Transactions");
