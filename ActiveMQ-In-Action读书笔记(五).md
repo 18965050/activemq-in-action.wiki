@@ -2,6 +2,7 @@
 
 ### Embed
 BrokerService: 对应&lt;broker&gt;标签
+
 BrokerFactory:用于已存在一个broker配置文件的情况下, 可通过BrokerFactory来创建BrokerService
 
 ### 和spring相结合

@@ -9,7 +9,7 @@
 - 对broker和client的高级配置
 - 动态轻便的管理
 
-##何时使用ActiveMQ
+## 何时使用ActiveMQ
 ![rpc调用方式-紧耦合](attachment/img/1/rpc-call.png)
 
 ![mom调用方式-松耦合](attachment/img/1/mom-call.png)
@@ -34,7 +34,7 @@
 	- JMSExpiration: 消息存活时间. 默认为0, 表示永不失效.可通过MessageProducer.setTimeToLive()方法设置, 也可通过MessageProducer.send()方法覆盖.
 	- JMSMessageID: 消息标识id. 可通过MessageProducer.setDisableMessageID(true)将此字段设置为null
 	- JMSPriority: 消息优先级.从0(lowest)到9(highest).JMS规范并没有要求厂商提供者按优先级发送, 尽管大多数厂商是这么实现的.
-	- JMSTimestamp: 消息发送时间戳.指的是消息从producer发送到provider的时间戳. 可通过Message-Producer.setDisableMessageTimestamp(true)将此字段设置为0
+	- JMSTimestamp: 消息发送时间戳.指的是消息从producer发送到provider的时间戳. 可通过MessageProducer.setDisableMessageTimestamp(true)将此字段设置为0
 	
   可选的可由client设置的Message Header,说明如下:
 	- JMSCorrelationID: 用于关联当前消息和上一个消息, 一般用于对消息请求进行相应的情况

@@ -15,6 +15,7 @@
 有些通知消息默认是不打开的, 比如消息传递,慢速消费者, 快速生产者情况下, 这可以在&lt;policyEntry&gt;标签的属性(比如advisoryForSlowConsumers)上做修改.
 
 通知消息destination说明如下:
+
 ![通知消息destination-1](attachment/img/7/advisory-message-destination-1.png)
 ![通知消息destination-2](attachment/img/7/advisory-message-destination-2.png)
 
